@@ -4,7 +4,7 @@ A sandbox for designing streets and junctions from above, then watching traffic 
 
 Open it: https://plaintermite.github.io/junction-studio/
 
-Build 518. The build number, the full list of changes and the known problems are in the app too: open the menu, then About.
+Build 519. The build number, the full list of changes and the known problems are in the app too: open the menu, then About.
 
 ## Try this
 
@@ -17,7 +17,7 @@ Build 518. The build number, the full list of changes and the known problems are
 
 ## Example designs
 
-Trail crossing with an island, bus stop beside a two-way cycleway, quiet one-way street, bus station in the middle of an avenue, avenue with buses in the middle, bicycle lane behind parking, square between two streets, protected bicycle junction, red bus corridor, tram junction, island bus stop, bus street and planted roundabout.
+One-way street with parking, footpath across a side street, trail crossing with an island, bus stop beside a two-way cycleway, quiet one-way street, bus station in the middle of an avenue, avenue with buses in the middle, bicycle lane behind parking, square between two streets, protected bicycle junction, red bus corridor, tram junction, island bus stop, bus street and planted roundabout.
 
 ## Known problems
 
