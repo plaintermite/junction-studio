@@ -4,7 +4,7 @@ A sandbox for designing streets and junctions from above, then watching traffic 
 
 Open it: https://plaintermite.github.io/junction-studio/
 
-Build 532. The build number, the full list of changes and the known problems are in the app too: open the menu, then About.
+Build 533. The build number, the full list of changes and the known problems are in the app too: open the menu, then About.
 
 ## Try this
 
